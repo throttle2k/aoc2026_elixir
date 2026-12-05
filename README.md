@@ -1,0 +1,4 @@
+# aoc2026_elixir
+My solutions for Advent of Code 2026 in Elixir
+
+- [x] Day 1: Dusty Shed
