@@ -1,7 +1,20 @@
 defmodule Day01.DustyShed do
+  @moduledoc """
+  Advent of Code 2026, day 1: Dusty Shed.
+
+  The input lists the ID number of every container in the shed, one per line.
+  Part 1 multiplies together the three IDs that appear most often in the list,
+  part 2 the three IDs that appear least often.
+  """
+
   @parts_count 3
 
+  @spec part1() :: integer()
+  @spec part1(String.t()) :: integer()
   def part1(input \\ read_input()), do: product_of_ids_by_frequency(input, :desc)
+
+  @spec part2() :: integer()
+  @spec part2(String.t()) :: integer()
   def part2(input \\ read_input()), do: product_of_ids_by_frequency(input, :asc)
 
   defp read_input do
