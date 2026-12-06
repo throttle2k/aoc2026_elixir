@@ -23,5 +23,7 @@ erl_crash.dump
 aoc2026_elixir-*.tar
 
 
-# Personal Advent of Code puzzle inputs must not be redistributed.
+# Personal Advent of Code puzzle inputs must not be redistributed,
+# and the answers belong to those inputs.
 /priv/*/input.txt
+/priv/*/answers.txt

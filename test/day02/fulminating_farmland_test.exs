@@ -34,12 +34,13 @@ defmodule Day02.FulminatingFarmlandTest do
     assert FulminatingFarmland.part2("roygbvroygbvroygbv") == 103
   end
 
-  @puzzle_input Application.app_dir(:aoc2026_elixir, "priv/day02/input.txt")
+  @tag skip: PuzzleAnswers.skip_reason(2, 1)
+  test "part 1 - puzzle input gives the accepted answer" do
+    assert to_string(FulminatingFarmland.part1()) == PuzzleAnswers.fetch!(2, 1)
+  end
 
-  # The puzzle input is not versioned, so a fresh clone cannot run this test.
-  @tag skip: not File.exists?(@puzzle_input) && "puzzle input not available"
-  test "puzzle input gives the accepted answers" do
-    assert FulminatingFarmland.part1() == 3475
-    assert FulminatingFarmland.part2() == 5677
+  @tag skip: PuzzleAnswers.skip_reason(2, 2)
+  test "part 2 - puzzle input gives the accepted answer" do
+    assert to_string(FulminatingFarmland.part2()) == PuzzleAnswers.fetch!(2, 2)
   end
 end

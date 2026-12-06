@@ -34,12 +34,13 @@ defmodule Day01.DustyShedTest do
     assert DustyShed.part2(@test_input) == 193_050
   end
 
-  @puzzle_input Application.app_dir(:aoc2026_elixir, "priv/day01/input.txt")
+  @tag skip: PuzzleAnswers.skip_reason(1, 1)
+  test "part 1 - puzzle input gives the accepted answer" do
+    assert to_string(DustyShed.part1()) == PuzzleAnswers.fetch!(1, 1)
+  end
 
-  # The puzzle input is not versioned, so a fresh clone cannot run this test.
-  @tag skip: not File.exists?(@puzzle_input) && "puzzle input not available"
-  test "puzzle input gives the accepted answers" do
-    assert DustyShed.part1() == 289_762_200
-    assert DustyShed.part2() == 67_156_852
+  @tag skip: PuzzleAnswers.skip_reason(1, 2)
+  test "part 2 - puzzle input gives the accepted answer" do
+    assert to_string(DustyShed.part2()) == PuzzleAnswers.fetch!(1, 2)
   end
 end
