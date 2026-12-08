@@ -5,3 +5,4 @@ My solutions for Advent of Code 2026 in Elixir
 - [x] Day 2: Fulminating Farmland
 - [x] Day 3: Foggy Forest
 - [x] Day 4: Perilous Pier
+- [x] Day 5: Rhythmic Factory
