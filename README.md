@@ -9,3 +9,4 @@ My solutions for Advent of Code 2026 in Elixir
 - [x] Day 6: Obscured Airfield
 - [x] Day 7: Lava Flows
 - [x] Day 8: Word Pass
+- [x] Day 9: Peaceful Parlor
